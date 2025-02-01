@@ -1,6 +1,6 @@
 ## INSTALACION DE LA APLICACION
 
-Se realiza un git Clone [al repositorio de retrobytenodejs](https://github.com/Team6-1DAM/Phone-shop)). Se accede a la carpeta donde se ha realizado el gitclone y se accede a su carpeta: cd Phone-shop
+Se realiza un git Clone [al repositorio Phone-shop](https://github.com/Team6-1DAM/Phone-shop). Se accede a la carpeta donde se ha realizado el gitclone y se accede a su carpeta: cd Phone-shop
 
 Para poder arrancar hay que tener en cuenta que la aplicación necesita tener creada la Base de Datos. En esta primera versión la base de datos hay que alojarla físicamente en el Backend de la carpeta del proyecto Phone, se tiene que llamar:
 
