@@ -5,4 +5,5 @@ El administrador tiene una vista ampliada de los datos de un producto conociendo
 
 **Pantalla Inicial para administradores**
 
-![image](https://github.com/user-attachments/assets/44081bba-464e-4a50-85f2-e8abcfcc4ef5)
+![image](https://github.com/user-attachments/assets/a13b8c89-04a4-4ac4-ac96-362540bef791)
+
