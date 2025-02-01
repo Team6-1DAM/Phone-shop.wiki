@@ -4,3 +4,5 @@ Phone-Shop es la primera versión de una pagina funcional de compra - venta de t
 El administrador tiene una vista ampliada de los datos de un producto conociendo sus unidades disponibles y los datos del proveedor que lo suministra. Un usuario anónimo solo puede ver los productos, un usuario registrado podrá comprar el producto y modificar sus datos de usuario. También esta previsto que cuando pueda comprar tendrá acceso a su historial de pedidos realizado. Para ello se ha construido la base de datos con SQLite. Y se ha dejado la BD inicial alojada en el mismo espacio físico del BACKEND(en la segunda versión, que coincidirá con la segunda evaluación se desplegará en otra ubicación mucho mas lógica).
 
 **Pantalla Inicial para administradores**
+
+![image](https://github.com/user-attachments/assets/44081bba-464e-4a50-85f2-e8abcfcc4ef5)
