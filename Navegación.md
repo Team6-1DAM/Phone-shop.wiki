@@ -10,7 +10,8 @@ de proveedores ni de unidades en stock.
 
 
 
-![image](https://github.com/user-attachments/assets/1a00567e-d35d-4ad9-b7e9-b4f52a0f237b)
+![image](https://github.com/user-attachments/assets/534b97d3-6bd0-48c6-bbfe-2152c75fd8a8)
+
 
 
 
@@ -20,7 +21,8 @@ de proveedores ni de unidades en stock.
 
 
 
-![image](https://github.com/user-attachments/assets/8d67c58e-b40c-410f-bc88-474f5dd86ca1)
+![image](https://github.com/user-attachments/assets/afe93d6d-054f-4552-b57a-c8a9a95b29e8)
+
 
 
 
@@ -33,4 +35,5 @@ el producto.
 
 
 
-![image](https://github.com/user-attachments/assets/5ffdffe4-1376-44d6-8e9b-2d102e57d26d)
+![image](https://github.com/user-attachments/assets/2da45f20-76a6-4db8-844d-57a0fbb8e763)
+
