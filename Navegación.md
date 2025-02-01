@@ -8,9 +8,12 @@ Si es un usuario anónimo, que no se ha registrado, solo tiene acceso a ver la l
 de proveedores ni de unidades en stock.
 
 
+![image](https://github.com/user-attachments/assets/fb81c60e-e06f-4e03-887e-7bb1650d3be8)
 
 
-![image](https://github.com/user-attachments/assets/534b97d3-6bd0-48c6-bbfe-2152c75fd8a8)
+
+
+
 
 
 
@@ -20,8 +23,8 @@ de proveedores ni de unidades en stock.
 
 
 
+![image](https://github.com/user-attachments/assets/534b97d3-6bd0-48c6-bbfe-2152c75fd8a8)
 
-![image](https://github.com/user-attachments/assets/afe93d6d-054f-4552-b57a-c8a9a95b29e8)
 
 
 
